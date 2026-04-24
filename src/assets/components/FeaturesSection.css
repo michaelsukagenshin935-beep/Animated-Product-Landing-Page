@@ -1,0 +1,53 @@
+.features-section-clean {
+  padding: 10rem 2rem;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.features-heading-clean {
+  font-family: 'Syne', 'Plus Jakarta Sans', sans-serif;
+  font-size: 3rem;
+  margin-bottom: 4rem;
+  text-align: center;
+  color: var(--text-main);
+  text-transform: uppercase;
+  letter-spacing: -1px;
+}
+
+.features-container-clean {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 700px;
+}
+
+.feature-card-clean {
+  background-color: rgba(255, 255, 255, 0.02);
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+  cursor: default;
+}
+
+.feature-card-clean:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.feature-card-clean h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--accent-secondary);
+}
+
+.feature-card-clean p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
